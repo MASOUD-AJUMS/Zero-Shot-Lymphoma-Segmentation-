@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Zero-Shot Lymphoma Segmentation Across Multi-Modal Medical Imaging: Evaluating Foundation Models on PET, CT, and Fused Representations"
+authors:
+  - family-names: "[Last name]"
+    given-names: "[First name]"
+    # Add all co-authors here
+repository-code: "https://github.com/MASOUD-AJUMS/Zero-Shot-Lymphoma-Segmentation-"
+keywords:
+  - lymphoma segmentation
+  - foundation models
+  - zero-shot learning
+  - PET/CT imaging
+  - medical image analysis
+  - deep learning
+  - SAM
+  - MedSAM
+license: MIT
+date-released: 2026-06-02
+version: "1.0.0"
